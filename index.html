@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#23594d">
+<title>Unloop · A quiet space</title>
+<link rel="icon" href="assets/192.png">
+<link rel="apple-touch-icon" href="assets/192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+<button class="brand" onclick="home()"><img src="assets/192.png" alt="">Unloop</button>
+<nav>
+<button onclick="home()">Home</button>
+<button onclick="historyView()">My space</button>
+<button onclick="support()">Support</button>
+<button id="theme" aria-label="Toggle night mode" onclick="document.body.classList.toggle('night')">◐</button>
+</nav>
+</header>
+<main tabindex="-1"></main>
+<footer>Private by default · Sessions stay in this tab unless you save them. <button onclick="support()">Privacy & help</button></footer>
+</body></html>

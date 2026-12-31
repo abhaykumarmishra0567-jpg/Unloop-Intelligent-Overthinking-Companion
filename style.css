@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{--paper:#f9f8f3;--card:#fffefa;--ink:#193f36;--muted:#536860;--line:#dfe4db;--accent:#205849;--wash:#e6efe7;margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.night{--paper:#102320;--card:#19312c;--ink:#eef3ea;--line:#39504a;--muted:#c3d3c9;--wash:#28473d;--accent:#367560;color-scheme:dark}
+header,main,footer{width:min(1080px,92%);margin:auto}
+header,nav,.row,.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;padding:23px 0}
+button,a,input,textarea,select{font:inherit;color:inherit}
+button,a{cursor:pointer}
+button{border:1px solid var(--line);background:var(--card);padding:11px 18px;border-radius:25px;font-weight:550;font-size:15px}
+button:hover{border-color:currentColor;filter:brightness(.96)}
+nav button,footer button,.brand,.back{background:none;border:0;padding:7px}
+.brand{font: bold 30px Georgia;letter-spacing:-1px;padding:0}
+img{width:39px;border-radius:13px}
+#theme{font-size:23px}
+main:focus{outline:0}
+.hero{background:#e5ecde url(assets/hills.webp) center/cover;border-radius:30px;padding:45px 5%;color:#183f35}
+.night .hero{background-image:linear-gradient(#102922c9,#102922ad),url(assets/hills.webp);color:white}
+h1,h2,h3{font:normal 40px/1.12 Georgia;margin:12px 0;letter-spacing:-.03em}
+h1{font-size:clamp(36px,4vw,56px)}
+h2{font-size:30px;margin:32px 0 18px}
+h3{font-size:24px}
+p{margin:10px 0 20px}
+.hero p{max-width:445px}
+.primary{background:var(--accent);color:white;border-color:transparent;padding:13px 23px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile,article,.box{background:var(--card);border:1px solid var(--line);border-radius:21px;padding:24px;text-align:left;overflow-wrap:anywhere}
+.tile{position:relative;font-weight:400}
+.tile:after{content:'↗';position:absolute;top:20px;right:23px;font-size:20px}
+.tile b{display:block;font:24px Georgia;margin:14px 0 5px}
+small,footer,label{color:var(--muted);font-size:14px}
+.tile i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#234e42;font:26px Georgia;background:#dbeadd}
+.tile:nth-child(3n+2) i{background:#f6e6ce}
+.tile:nth-child(3n) i{background:#e1e5f3}
+article{max-width:740px;margin:auto;padding:clamp(18px,4vw,42px)}
+input,textarea,select{width:100%;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:12px;margin:6px 0 14px;color:var(--ink)}
+textarea{min-height:94px;resize:vertical}
+label{display:block;margin-top:9px}
+.box,.bubble{background:var(--wash);padding:16px;margin:14px 0;white-space:pre-wrap}
+.bubble{border-radius:17px 17px 17px 3px;max-width:90%;width:fit-content}
+.mine{background:var(--accent);color:white;margin-left:auto;border-radius:17px 17px 3px}
+#log{max-height:41vh;overflow:auto}
+footer{text-align:center;padding:28px 0}
+.orb{width:160px;height:160px;border-radius:50%;margin:42px auto;background:radial-gradient(circle at 35% 35%,#ecf6dd,#9fc7b8 65%,#6ca193);transition:transform 4s ease-in-out}
+.center{text-align:center}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{background-position:60% center}.hero p{max-width:58%}}
+@media(max-width:600px){.grid{grid-template-columns:1fr;gap:10px}.tile{padding:18px 40px 18px 78px}.tile i{position:absolute;left:16px;top:22px}.tile b{margin:0;font-size:22px}.hero{padding:24px 20px 104px;background-size:150% auto;background-position:bottom right;background-repeat:no-repeat}.hero p{max-width:100%}.night .hero{background-color:#223e34}.brand{font-size:22px}img{width:30px}nav{gap:0}nav button{font-size:13px;padding:5px}header{gap:4px;padding:16px 0}.brand{gap:5px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
